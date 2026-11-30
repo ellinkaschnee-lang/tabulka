@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tabulka</title>
+</head>
+<body>
+ <table><border="1">
+    <caption></caption>
+    <tr>
+       <td>A1</td>
+       <td>B1</td>
+       <td rowspan="4">C1</td>
+    </tr>
+    <tr>
+        <td>A2</td>
+        <td rowspan="2">B2</td>
+    </tr>
+    <tr>
+        <td>A3</td>
+    </tr>
+    <tr>
+        <td colspan="2">A4</td>
+    </tr>
+    </border>
+ </table>
+ 
+</body>
+</html>
